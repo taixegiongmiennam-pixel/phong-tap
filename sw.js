@@ -1,5 +1,5 @@
 // Bản đặt trên web của Phòng tập – lưu trang vào máy để mở được khi mất mạng. Đổi VERSION mỗi bản mới (dung_ban_web.py tự đổi).
-const VERSION = 'PT-0712b';
+const VERSION = 'PT-0712c';
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(['./'])).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
   // Cùng tên miền với app khác (Đếm Tinh): chỉ xóa đệm của mình (tên bắt đầu 'PT-').
